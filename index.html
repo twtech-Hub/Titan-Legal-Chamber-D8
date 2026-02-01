@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TITAN LEGAL | Supreme Court Chambers Bangladesh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 800: '#1e293b', 900: '#0f172a', 950: '#020617' },
+                        crimson: { 600: '#dc2626', 700: '#b91c1c', 800: '#991b1b' },
+                        titanium: '#f1f5f9'
+                    },
+                    fontFamily: {
+                        heading: ['Oswald', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        .nav-scrolled { background-color: #0f172a; padding-top: 15px; padding-bottom: 15px; border-bottom: 2px solid #b91c1c; }
+        .service-hover:hover .service-icon { transform: rotateY(180deg); color: #dc2626; }
+        .btn-power { position: relative; overflow: hidden; transition: all 0.3s; }
+        .btn-power:after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 100%; background-color: #b91c1c; z-index: -1; transform: scaleX(0); transform-origin: right; transition: transform 0.3s; }
+        .btn-power:hover:after { transform: scaleX(1); transform-origin: left; }
+        .btn-power:hover { color: white; border-color: #b91c1c; }
+    </style>
+</head>
+<body class="font-body text-slate-800 bg-white antialiased">
+
+    <div class="bg-crimson-800 text-white text-xs font-bold py-3 uppercase tracking-widest">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
+                <span>Supreme Court Enlisted • 24/7 Criminal Defense Unit</span>
+            </div>
+            <a href="tel:+8801711000000" class="hover:text-slate-300 transition"><i class="fas fa-phone-alt mr-2"></i>Emergency Bail: +880 1711-000000</a>
+        </div>
+    </div>
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-navy-950 text-white py-6 border-b border-slate-800">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-shield-halved text-4xl text-crimson-600"></i>
+                <div class="leading-none">
+                    <h1 class="font-heading text-3xl font-bold tracking-tighter">TITAN</h1>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-[0.4em] font-bold">Barristers & Advocates</p>
+                </div>
+            </div>
+
+            <ul class="hidden lg:flex gap-8 text-sm font-bold uppercase tracking-wide">
+                <li><a href="index.html" class="text-crimson-600">Home</a></li>
+                <li><a href="about.html" class="hover:text-crimson-500 transition">Firm</a></li>
+                <li><a href="services.html" class="hover:text-crimson-500 transition">Practice</a></li>
+                <li><a href="team.html" class="hover:text-crimson-500 transition">Attorneys</a></li>
+                <li><a href="cases.html" class="hover:text-crimson-500 transition">Verdicts</a></li>
+                <li><a href="blog.html" class="hover:text-crimson-500 transition">Library</a></li>
+                <li><a href="contact.html" class="hover:text-crimson-500 transition">Contact</a></li>
+            </ul>
+
+            <div class="hidden lg:block">
+                <a href="appointment.html" class="border-2 border-white px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:bg-white hover:text-navy-900 transition">Book Consult</a>
+            </div>
+
+            <button id="mobileBtn" class="lg:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+
+        <div id="mobileMenu" class="hidden bg-navy-900 border-t border-slate-800 absolute w-full left-0 top-full">
+            <ul class="flex flex-col p-6 gap-4 text-center font-heading uppercase tracking-widest">
+                <li><a href="index.html" class="text-crimson-500">Home</a></li>
+                <li><a href="services.html">Practice Areas</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="appointment.html" class="bg-crimson-700 text-white py-2 block">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="relative h-screen flex items-center bg-navy-900 hero-clip">
+        <div class="absolute inset-0 opacity-40">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070" class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto px-6 relative z-10 pt-20">
+            <div class="border-l-8 border-crimson-600 pl-8 max-w-4xl">
+                <p class="text-crimson-500 font-bold uppercase tracking-[0.3em] mb-4">Dhaka • Chittagong • Sylhet</p>
+                <h1 class="font-heading text-6xl md:text-8xl text-white font-bold mb-6 leading-none">
+                    UNYIELDING <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-slate-200 to-slate-500">DEFENSE.</span>
+                </h1>
+                <p class="text-slate-300 text-xl md:text-2xl mb-10 font-light max-w-2xl">
+                    We don't just practice law; we define it. The premier choice for multinational corporations and high-profile criminal defense in Bangladesh.
+                </p>
+                <div class="flex gap-6">
+                    <a href="services.html" class="bg-crimson-700 text-white px-10 py-4 font-heading font-bold uppercase tracking-widest hover:bg-crimson-800 transition shadow-lg shadow-crimson-900/50">Our Expertise</a>
+                    <a href="cases.html" class="border-2 border-slate-500 text-white px-10 py-4 font-heading font-bold uppercase tracking-widest hover:border-white hover:bg-white hover:text-navy-900 transition">Case Results</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="container mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h4 class="font-heading text-4xl font-bold text-navy-900 mb-6">THE TITAN DOCTRINE</h4>
+                <div class="w-24 h-2 bg-crimson-600 mb-8"></div>
+                <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                    In the corridors of the High Court Division, hesitation is failure. Titan Legal operates with a singular philosophy: **Strategic Aggression**. Whether restructuring a conglomerate's debt or fighting a 561A petition, we apply overwhelming legal force.
+                </p>
+                <ul class="space-y-4 font-bold text-navy-800 uppercase text-sm tracking-wide">
+                    <li class="flex items-center gap-3"><i class="fas fa-check-square text-crimson-600"></i> Corporate & FDI Specialization</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check-square text-crimson-600"></i> White Collar Criminal Defense</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check-square text-crimson-600"></i> Constitutional Writ Jurisdiction</li>
+                </ul>
+            </div>
+            <div class="relative">
+                <div class="absolute -bottom-6 -right-6 w-full h-full border-4 border-navy-900 z-0"></div>
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=2071" class="relative z-10 w-full shadow-xl grayscale hover:grayscale-0 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-navy-950 text-white">
+        <div class="container mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-slate-800">
+            <div>
+                <div class="text-5xl font-heading font-bold text-crimson-500 mb-2">25+</div>
+                <p class="text-xs uppercase tracking-widest text-slate-400">Years of Practice</p>
+            </div>
+            <div>
+                <div class="text-5xl font-heading font-bold text-crimson-500 mb-2">1B+</div>
+                <p class="text-xs uppercase tracking-widest text-slate-400">BDT Recovered</p>
+            </div>
+            <div>
+                <div class="text-5xl font-heading font-bold text-crimson-500 mb-2">300</div>
+                <p class="text-xs uppercase tracking-widest text-slate-400">Corporate Clients</p>
+            </div>
+            <div>
+                <div class="text-5xl font-heading font-bold text-crimson-500 mb-2">98%</div>
+                <p class="text-xs uppercase tracking-widest text-slate-400">Success Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-titanium">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold text-navy-900">AREAS OF DOMINANCE</h2>
+                <div class="w-16 h-1 bg-crimson-600 mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 shadow-lg border-b-4 border-transparent hover:border-crimson-600 transition duration-300 service-hover group">
+                    <i class="fas fa-building text-5xl text-navy-800 mb-6 service-icon transition duration-500"></i>
+                    <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Corporate Affairs</h3>
+                    <p class="text-slate-600 text-sm mb-6">RJSC incorporation, trade licenses, and complex M&A structuring for foreign investors.</p>
+                    <a href="services.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest group-hover:text-navy-900">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                <div class="bg-white p-10 shadow-lg border-b-4 border-transparent hover:border-crimson-600 transition duration-300 service-hover group">
+                    <i class="fas fa-gavel text-5xl text-navy-800 mb-6 service-icon transition duration-500"></i>
+                    <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Criminal Law</h3>
+                    <p class="text-slate-600 text-sm mb-6">High-stakes defense for corruption (ACC), money laundering, and capital offenses.</p>
+                    <a href="services.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest group-hover:text-navy-900">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                <div class="bg-white p-10 shadow-lg border-b-4 border-transparent hover:border-crimson-600 transition duration-300 service-hover group">
+                    <i class="fas fa-file-contract text-5xl text-navy-800 mb-6 service-icon transition duration-500"></i>
+                    <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Land & Property</h3>
+                    <p class="text-slate-600 text-sm mb-6">Forensic deed verification, partition suits, and eviction orders in Dhaka District Court.</p>
+                    <a href="services.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest group-hover:text-navy-900">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-white relative overflow-hidden">
+        <div class="absolute right-0 top-0 w-1/2 h-full bg-navy-50 skew-x-12 z-0"></div>
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-12 relative z-10">
+            <div class="md:w-1/2">
+                <h4 class="text-crimson-600 font-bold uppercase tracking-widest mb-2">Head of Chambers</h4>
+                <h2 class="font-heading text-5xl text-navy-900 font-bold mb-6">Barrister S. Khan</h2>
+                <p class="text-slate-600 text-lg mb-6 italic border-l-4 border-navy-900 pl-4">
+                    "We do not negotiate from a position of weakness. We build your case to ensure you dictate the terms."
+                </p>
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div>
+                        <p class="font-bold text-navy-900">Bar-at-Law</p>
+                        <p class="text-xs text-slate-500 uppercase">Lincoln's Inn, UK</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-navy-900">Senior Advocate</p>
+                        <p class="text-xs text-slate-500 uppercase">Supreme Court of BD</p>
+                    </div>
+                </div>
+                <a href="team.html" class="btn-power border-2 border-navy-900 text-navy-900 px-8 py-3 font-heading font-bold uppercase tracking-widest inline-block">View Profile</a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=2000" class="w-full h-auto shadow-2xl filter grayscale hover:grayscale-0 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-navy-900 text-white overflow-hidden">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="md:w-1/3">
+                    <h3 class="font-heading text-3xl">LATEST VICTORIES</h3>
+                    <a href="cases.html" class="text-crimson-500 text-sm uppercase font-bold hover:text-white transition">View All Cases <i class="fas fa-chevron-right"></i></a>
+                </div>
+                <div class="md:w-2/3 border-l border-slate-700 pl-8">
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center border-b border-slate-800 pb-4">
+                            <div>
+                                <p class="text-crimson-500 text-xs font-bold uppercase">Corporate • High Court</p>
+                                <h4 class="font-heading text-xl">Writ Petition against VAT Authority</h4>
+                            </div>
+                            <span class="bg-white text-navy-900 px-3 py-1 font-bold text-xs uppercase">Stay Granted</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-slate-800 pb-4">
+                            <div>
+                                <p class="text-crimson-500 text-xs font-bold uppercase">Criminal • Sessions Court</p>
+                                <h4 class="font-heading text-xl">Acquittal in Cheque Dishonor Case</h4>
+                            </div>
+                            <span class="bg-white text-navy-900 px-3 py-1 font-bold text-xs uppercase">Dismissed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="font-heading text-4xl text-center text-navy-900 font-bold mb-12">THE TITAN ADVANTAGE</h2>
+            <div class="space-y-4">
+                <div class="border border-slate-200">
+                    <button class="w-full flex justify-between items-center p-6 bg-titanium hover:bg-slate-200 transition text-left" onclick="toggleAccordion('acc1')">
+                        <span class="font-heading text-xl font-bold text-navy-900">01. PREDICTIVE STRATEGY</span>
+                        <i class="fas fa-plus text-crimson-600"></i>
+                    </button>
+                    <div id="acc1" class="hidden p-6 text-slate-600 bg-white">
+                        We don't react; we anticipate. Our team analyzes precedents to predict opposition moves before they happen, securing your position early.
+                    </div>
+                </div>
+                <div class="border border-slate-200">
+                    <button class="w-full flex justify-between items-center p-6 bg-titanium hover:bg-slate-200 transition text-left" onclick="toggleAccordion('acc2')">
+                        <span class="font-heading text-xl font-bold text-navy-900">02. IRONCLAD PRIVACY</span>
+                        <i class="fas fa-plus text-crimson-600"></i>
+                    </button>
+                    <div id="acc2" class="hidden p-6 text-slate-600 bg-white">
+                        In Bangladesh, discretion is currency. We employ military-grade encryption for all client communications and data storage.
+                    </div>
+                </div>
+                <div class="border border-slate-200">
+                    <button class="w-full flex justify-between items-center p-6 bg-titanium hover:bg-slate-200 transition text-left" onclick="toggleAccordion('acc3')">
+                        <span class="font-heading text-xl font-bold text-navy-900">03. 24/7 RAPID RESPONSE</span>
+                        <i class="fas fa-plus text-crimson-600"></i>
+                    </button>
+                    <div id="acc3" class="hidden p-6 text-slate-600 bg-white">
+                        Legal crises don't wait for office hours. Our emergency criminal defense unit is active round-the-clock for bail and police custody matters.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white border-t border-slate-100">
+        <div class="container mx-auto text-center">
+            <p class="text-slate-400 text-xs font-bold uppercase tracking-[0.2em] mb-8">Trusted by Industry Leaders</p>
+            <div class="flex flex-wrap justify-center gap-12 text-slate-300 text-4xl">
+                <i class="fab fa-aws hover:text-navy-900 transition"></i>
+                <i class="fab fa-google hover:text-navy-900 transition"></i>
+                <i class="fab fa-airbnb hover:text-navy-900 transition"></i>
+                <i class="fab fa-uber hover:text-navy-900 transition"></i>
+                <i class="fab fa-apple hover:text-navy-900 transition"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-navy-900 relative">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="container mx-auto text-center relative z-10 max-w-3xl">
+            <i class="fas fa-quote-right text-6xl text-crimson-800 mb-8 opacity-50"></i>
+            <h3 class="font-heading text-2xl md:text-3xl text-white leading-relaxed mb-8">
+                "Titan Legal turned a hopeless corporate dispute into a landmark victory. Their aggression in the courtroom is matched only by their strategic brilliance."
+            </h3>
+            <div class="flex items-center justify-center gap-4">
+                <div class="w-12 h-12 bg-crimson-600 rounded-full flex items-center justify-center text-white font-bold text-xl">R</div>
+                <div class="text-left">
+                    <p class="text-white font-bold uppercase">Rahim Ahmed</p>
+                    <p class="text-slate-400 text-xs uppercase tracking-widest">CEO, Zenith Textiles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <h2 class="font-heading text-4xl font-bold text-navy-900">INTELLIGENCE BRIEF</h2>
+                <a href="blog.html" class="text-crimson-600 font-bold uppercase tracking-widest text-sm hover:text-navy-900">View Archive</a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=2070" class="w-full h-56 object-cover transition duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    </div>
+                    <p class="text-crimson-600 text-xs font-bold uppercase mb-2">Corporate • Jan 2026</p>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 group-hover:text-crimson-700 transition">FDI in Bangladesh: New BIDA Regulations Explained</h3>
+                </article>
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=2070" class="w-full h-56 object-cover transition duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    </div>
+                    <p class="text-crimson-600 text-xs font-bold uppercase mb-2">Criminal Law • Dec 2025</p>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 group-hover:text-crimson-700 transition">Understanding 561A: Quashing Proceedings in High Court</h3>
+                </article>
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1479142506502-19b3a3b7ff33?q=80&w=2070" class="w-full h-56 object-cover transition duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    </div>
+                    <p class="text-crimson-600 text-xs font-bold uppercase mb-2">Real Estate • Nov 2025</p>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 group-hover:text-crimson-700 transition">Land Verification: Avoiding Scams in Dhaka</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-navy-950 text-white border-t-4 border-crimson-600">
+        <div class="py-16 border-b border-slate-800 text-center">
+            <h2 class="font-heading text-4xl font-bold mb-6">DO NOT LEAVE YOUR FATE TO CHANCE</h2>
+            <p class="text-slate-400 mb-8 max-w-2xl mx-auto">The law favors the prepared. Secure a consultation with the nation's top legal minds today.</p>
+            <a href="appointment.html" class="bg-crimson-700 text-white px-12 py-4 font-heading font-bold uppercase tracking-widest hover:bg-white hover:text-navy-900 transition text-lg">Schedule Consultation</a>
+        </div>
+
+        <div class="container mx-auto px-6 py-16 grid md:grid-cols-4 gap-12 text-sm">
+            <div>
+                <h3 class="font-heading text-2xl font-bold mb-6 text-crimson-500">TITAN</h3>
+                <p class="text-slate-400 leading-relaxed mb-4">
+                    Dhaka's fortress of legal defense. We serve corporations and individuals with unyielding dedication.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase tracking-widest mb-6">Practice</h4>
+                <ul class="space-y-3 text-slate-400">
+                    <li><a href="services.html" class="hover:text-white transition">Corporate Law</a></li>
+                    <li><a href="services.html" class="hover:text-white transition">Criminal Defense</a></li>
+                    <li><a href="services.html" class="hover:text-white transition">Writ Jurisdiction</a></li>
+                    <li><a href="services.html" class="hover:text-white transition">Land & Property</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase tracking-widest mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-slate-400">
+                    <li><a href="about.html" class="hover:text-white transition">Legacy</a></li>
+                    <li><a href="team.html" class="hover:text-white transition">Partners</a></li>
+                    <li><a href="cases.html" class="hover:text-white transition">Verdicts</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase tracking-widest mb-6">Contact</h4>
+                <ul class="space-y-3 text-slate-400">
+                    <li class="flex items-start gap-3"><i class="fas fa-map-marker-alt mt-1 text-crimson-500"></i> Level 10, Titan Tower, Gulshan-1, Dhaka</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-phone text-crimson-500"></i> +880 2 988-0000</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-envelope text-crimson-500"></i> info@titan.bd</li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-black py-4 text-center text-xs text-slate-600 uppercase tracking-widest">
+            &copy; 2026 Titan Legal Chambers. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled');
+            } else {
+                nav.classList.remove('nav-scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const btn = document.getElementById('mobileBtn');
+        const menu = document.getElementById('mobileMenu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Accordion
+        function toggleAccordion(id) {
+            const el = document.getElementById(id);
+            if(el.classList.contains('hidden')) {
+                el.classList.remove('hidden');
+            } else {
+                el.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>

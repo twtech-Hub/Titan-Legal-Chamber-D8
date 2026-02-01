@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Panel | TITAN LEGAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 800: '#1e293b', 900: '#0f172a', 950: '#020617' },
+                        crimson: { 600: '#dc2626', 700: '#b91c1c', 800: '#991b1b' },
+                        titanium: '#f1f5f9'
+                    },
+                    fontFamily: {
+                        heading: ['Oswald', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        .nav-scrolled { background-color: #0f172a; padding-top: 15px; padding-bottom: 15px; border-bottom: 2px solid #b91c1c; }
+        .member-card:hover .overlay { opacity: 1; bottom: 0; }
+        .overlay { opacity: 0; bottom: -20px; transition: all 0.4s ease; }
+        .modal-enter { animation: modalIn 0.3s ease-out forwards; }
+        @keyframes modalIn { from { opacity: 0; transform: scale(0.95) translateY(20px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+        .btn-power:hover { box-shadow: 4px 4px 0px #b91c1c; transform: translate(-2px, -2px); }
+    </style>
+</head>
+<body class="font-body text-slate-800 bg-white antialiased">
+
+    <div class="bg-crimson-800 text-white text-xs font-bold py-3 uppercase tracking-widest">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
+                <span>Supreme Court Enlisted • 24/7 Criminal Defense Unit</span>
+            </div>
+            <a href="tel:+8801711000000" class="hover:text-slate-300 transition"><i class="fas fa-phone-alt mr-2"></i>Emergency Bail: +880 1711-000000</a>
+        </div>
+    </div>
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-navy-950 text-white py-6 border-b border-slate-800">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-shield-halved text-4xl text-crimson-600"></i>
+                <div class="leading-none">
+                    <h1 class="font-heading text-3xl font-bold tracking-tighter">TITAN</h1>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-[0.4em] font-bold">Barristers & Advocates</p>
+                </div>
+            </div>
+            <ul class="hidden lg:flex gap-8 text-sm font-bold uppercase tracking-wide">
+                <li><a href="index.html" class="hover:text-crimson-500 transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-crimson-500 transition">Firm</a></li>
+                <li><a href="services.html" class="hover:text-crimson-500 transition">Practice</a></li>
+                <li><a href="team.html" class="text-crimson-600">Attorneys</a></li>
+                <li><a href="cases.html" class="hover:text-crimson-500 transition">Verdicts</a></li>
+                <li><a href="blog.html" class="hover:text-crimson-500 transition">Library</a></li>
+                <li><a href="contact.html" class="hover:text-crimson-500 transition">Contact</a></li>
+            </ul>
+            <div class="hidden lg:block">
+                <a href="appointment.html" class="border-2 border-white px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:bg-white hover:text-navy-900 transition">Book Consult</a>
+            </div>
+            <button id="mobileBtn" class="lg:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobileMenu" class="hidden bg-navy-900 border-t border-slate-800 absolute w-full left-0 top-full">
+            <ul class="flex flex-col p-6 gap-4 text-center font-heading uppercase tracking-widest">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="team.html" class="text-crimson-500">The Panel</a></li>
+                <li><a href="appointment.html" class="bg-crimson-700 text-white py-2 block">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="relative py-32 flex items-center bg-navy-900 hero-clip">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=2070" class="w-full h-full object-cover grayscale">
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="font-heading text-5xl md:text-7xl text-white font-bold mb-6 tracking-tight">THE LEGAL COUNCIL</h1>
+            <div class="w-24 h-2 bg-crimson-600 mx-auto mb-8"></div>
+            <p class="text-slate-300 text-lg md:text-xl font-light max-w-2xl mx-auto uppercase tracking-widest">
+                The nation's most formidable legal minds. Forged in local courts, refined in international jurisprudence.
+            </p>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="container mx-auto grid md:grid-cols-2 gap-16 items-center max-w-6xl">
+            <div class="relative group cursor-pointer" onclick="openModal('khan')">
+                <div class="absolute -inset-4 bg-crimson-600/10 scale-95 group-hover:scale-100 transition duration-500"></div>
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1000" class="relative z-10 w-full grayscale shadow-2xl transition duration-700 group-hover:grayscale-0">
+                <div class="absolute bottom-0 left-0 right-0 p-6 bg-navy-950/90 text-white z-20 border-l-4 border-crimson-600">
+                    <span class="text-crimson-500 text-xs font-bold uppercase tracking-widest">Click to view Biography</span>
+                </div>
+            </div>
+            <div>
+                <span class="text-crimson-700 font-bold uppercase tracking-[0.2em] text-xs mb-4 block">Founding Partner & Head of Chambers</span>
+                <h2 class="font-heading text-5xl text-navy-900 font-bold mb-6">Barrister S. Khan</h2>
+                <p class="text-slate-500 text-sm font-bold uppercase mb-8 tracking-widest border-b border-slate-200 pb-4">Senior Advocate • Appellate Division</p>
+                <p class="text-slate-600 leading-relaxed mb-8 text-lg">
+                    "Reputation is the only currency that matters in the Supreme Court. With 30 years of practice, Barrister Khan has appeared in over 1,000 reported cases, shaping the constitutional fabric of modern Bangladesh."
+                </p>
+                <div class="grid grid-cols-2 gap-8 pt-4">
+                    <div>
+                        <h4 class="text-navy-900 font-heading text-xl font-bold uppercase">Credentials</h4>
+                        <p class="text-slate-500 text-sm mt-1">Bar-at-Law (Lincoln's Inn)<br>LL.M, University of London</p>
+                    </div>
+                    <div>
+                        <h4 class="text-navy-900 font-heading text-xl font-bold uppercase">Expertise</h4>
+                        <p class="text-slate-500 text-sm mt-1">Writ Jurisdiction<br>Commercial Arbitration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-8 px-6 bg-navy-950 sticky top-[88px] z-40 border-b border-slate-800">
+        <div class="container mx-auto flex justify-center flex-wrap gap-4">
+            <button onclick="filterTeam('all')" class="filter-btn active text-xs font-bold uppercase tracking-widest text-white border-b-2 border-crimson-600 px-6 py-2 transition">Full Panel</button>
+            <button onclick="filterTeam('partner')" class="filter-btn text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-white transition px-6 py-2">Partners</button>
+            <button onclick="filterTeam('associate')" class="filter-btn text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-white transition px-6 py-2">Associates</button>
+            <button onclick="filterTeam('consultant')" class="filter-btn text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-white transition px-6 py-2">Consultants</button>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-titanium">
+        <div class="container mx-auto">
+            <h3 class="font-heading text-4xl text-navy-900 font-bold mb-16 border-l-8 border-crimson-600 pl-6">THE PARTNERSHIP</h3>
+            <div class="grid md:grid-cols-3 gap-10" id="teamGrid">
+                
+                <div class="member-card group relative bg-white border border-slate-200 cursor-pointer overflow-hidden shadow-xl" data-role="partner" onclick="openModal('ahmed')">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000" class="w-full h-[450px] object-cover grayscale transition duration-700 group-hover:scale-110 group-hover:grayscale-0">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-navy-950 via-navy-900/80 to-transparent p-8 pt-20 overlay">
+                        <p class="text-crimson-500 text-xs font-bold uppercase tracking-widest mb-2">Managing Partner</p>
+                        <h4 class="font-heading text-2xl text-white font-bold uppercase">Advocate Nusrat Ahmed</h4>
+                        <p class="text-slate-400 text-xs mt-3 uppercase tracking-widest">Specialist: Corporate & Family Law</p>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full group-hover:opacity-0 transition bg-navy-950/40 backdrop-blur-sm">
+                        <h4 class="font-heading text-xl text-white font-bold uppercase">Adv. Nusrat Ahmed</h4>
+                    </div>
+                </div>
+
+                <div class="member-card group relative bg-white border border-slate-200 cursor-pointer overflow-hidden shadow-xl" data-role="partner" onclick="openModal('rahman')">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000" class="w-full h-[450px] object-cover grayscale transition duration-700 group-hover:scale-110 group-hover:grayscale-0">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-navy-950 via-navy-900/80 to-transparent p-8 pt-20 overlay">
+                        <p class="text-crimson-500 text-xs font-bold uppercase tracking-widest mb-2">Partner (Litigation)</p>
+                        <h4 class="font-heading text-2xl text-white font-bold uppercase">Barrister Z. Rahman</h4>
+                        <p class="text-slate-400 text-xs mt-3 uppercase tracking-widest">Specialist: Criminal Defense & Bail</p>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full group-hover:opacity-0 transition bg-navy-950/40 backdrop-blur-sm">
+                        <h4 class="font-heading text-xl text-white font-bold uppercase">Barrister Z. Rahman</h4>
+                    </div>
+                </div>
+
+                <div class="member-card group relative bg-white border border-slate-200 cursor-pointer overflow-hidden shadow-xl" data-role="partner" onclick="openModal('siddique')">
+                    <img src="https://images.unsplash.com/photo-1556157382-97dee2dcb7bf?q=80&w=1000" class="w-full h-[450px] object-cover grayscale transition duration-700 group-hover:scale-110 group-hover:grayscale-0">
+                    <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-navy-950 via-navy-900/80 to-transparent p-8 pt-20 overlay">
+                        <p class="text-crimson-500 text-xs font-bold uppercase tracking-widest mb-2">Partner (Advisory)</p>
+                        <h4 class="font-heading text-2xl text-white font-bold uppercase">Advocate T. Siddique</h4>
+                        <p class="text-slate-400 text-xs mt-3 uppercase tracking-widest">Specialist: Taxation & VAT</p>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full group-hover:opacity-0 transition bg-navy-950/40 backdrop-blur-sm">
+                        <h4 class="font-heading text-xl text-white font-bold uppercase">Adv. T. Siddique</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white border-t border-slate-200">
+        <div class="container mx-auto">
+            <h3 class="font-heading text-3xl text-navy-900 font-bold mb-12 border-l-8 border-slate-300 pl-6">SENIOR ASSOCIATES</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="group cursor-pointer member-card" data-role="associate" onclick="openModal('kamal')">
+                    <div class="mb-4 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1000" class="w-full h-72 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-heading text-xl font-bold text-navy-900 uppercase">Barrister F. Kamal</h4>
+                    <p class="text-crimson-600 text-xs font-bold uppercase mt-1">Banking Law</p>
+                </div>
+                <div class="group cursor-pointer member-card" data-role="associate" onclick="openModal('laila')">
+                    <div class="mb-4 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1000" class="w-full h-72 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-heading text-xl font-bold text-navy-900 uppercase">Adv. Laila Bari</h4>
+                    <p class="text-crimson-600 text-xs font-bold uppercase mt-1">Cyber Tribunal</p>
+                </div>
+                <div class="group cursor-pointer member-card" data-role="associate" onclick="openModal('tarek')">
+                    <div class="mb-4 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=1000" class="w-full h-72 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-heading text-xl font-bold text-navy-900 uppercase">Adv. Tarek Zia</h4>
+                    <p class="text-crimson-600 text-xs font-bold uppercase mt-1">Land Recovery</p>
+                </div>
+                <div class="group cursor-pointer member-card" data-role="associate" onclick="openModal('salma')">
+                    <div class="mb-4 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1548142813-c348350df52b?q=80&w=1000" class="w-full h-72 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    </div>
+                    <h4 class="font-heading text-xl font-bold text-navy-900 uppercase">Barrister S. Azad</h4>
+                    <p class="text-crimson-600 text-xs font-bold uppercase mt-1">International Trade</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-navy-900 text-white">
+        <div class="container mx-auto text-center">
+            <h3 class="text-slate-400 font-bold uppercase tracking-widest text-xs mb-10">ALUMNI OF THE WORLD'S ELITE INSTITUTIONS</h3>
+            <div class="flex flex-wrap justify-center gap-12 text-5xl opacity-40">
+                <i class="fas fa-graduation-cap hover:text-crimson-500 transition"></i>
+                <i class="fas fa-university hover:text-crimson-500 transition"></i>
+                <i class="fas fa-book-open hover:text-crimson-500 transition"></i>
+                <i class="fas fa-scroll hover:text-crimson-500 transition"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white border-b border-slate-100">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="font-heading text-4xl font-bold text-navy-900 mb-8">GLOBAL EXPERTISE</h2>
+            <p class="text-slate-600 mb-12">Our panel includes non-resident consultants based in London and Singapore, providing cross-jurisdictional advice for multinational corporations.</p>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="p-8 border border-slate-200 bg-slate-50 text-left flex items-center gap-6 group hover:border-crimson-600 transition" data-role="consultant">
+                    <div class="w-16 h-16 bg-navy-900 flex items-center justify-center text-white font-bold text-xl rounded-full">UK</div>
+                    <div>
+                        <h4 class="font-heading text-xl font-bold uppercase">Johnathan Wright</h4>
+                        <p class="text-xs text-slate-500 font-bold uppercase">Arbitration Consultant • London</p>
+                    </div>
+                </div>
+                <div class="p-8 border border-slate-200 bg-slate-50 text-left flex items-center gap-6 group hover:border-crimson-600 transition" data-role="consultant">
+                    <div class="w-16 h-16 bg-navy-900 flex items-center justify-center text-white font-bold text-xl rounded-full">SG</div>
+                    <div>
+                        <h4 class="font-heading text-xl font-bold uppercase">Lee Wei Song</h4>
+                        <p class="text-xs text-slate-500 font-bold uppercase">Maritime Consultant • Singapore</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-titanium">
+        <div class="container mx-auto flex flex-col md:flex-row gap-12 items-center bg-white p-12 border-r-8 border-navy-900 shadow-xl">
+            <div class="md:w-2/3">
+                <h3 class="font-heading text-3xl font-bold text-navy-900 mb-4 uppercase">PRECEDENT RESEARCH WING</h3>
+                <p class="text-slate-600 leading-relaxed mb-0 uppercase text-xs font-bold tracking-widest">
+                    Behind every partner stands a dedicated team of 20 legal researchers who analyze historical DLR/ALR volumes to build unshakeable cases.
+                </p>
+            </div>
+            <div class="md:w-1/3 text-center">
+                <i class="fas fa-magnifying-glass-chart text-7xl text-navy-100"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-crimson-700 text-white overflow-hidden">
+        <div class="whitespace-nowrap animate-marquee flex gap-12 font-heading text-2xl font-bold uppercase">
+            <span>Now Hiring Senior Associates</span>
+            <span>•</span>
+            <span>Pupillage Sessions Open 2026</span>
+            <span>•</span>
+            <span>Apply to hr@titan.bd</span>
+            <span>•</span>
+            <span>Now Hiring Senior Associates</span>
+            <span>•</span>
+            <span>Pupillage Sessions Open 2026</span>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white text-center">
+        <h2 class="font-heading text-5xl text-navy-900 font-bold mb-6">RETAIN THE MASTERS</h2>
+        <p class="text-slate-500 mb-10 max-w-xl mx-auto uppercase font-bold tracking-widest">Schedule a private diagnostic with our Senior Partnership.</p>
+        <a href="appointment.html" class="inline-block bg-navy-900 text-white px-12 py-4 font-heading font-bold uppercase tracking-widest hover:bg-crimson-700 transition shadow-xl">Secure Counsel</a>
+    </section>
+
+    <footer class="bg-navy-950 text-white border-t-4 border-crimson-600 pt-16 pb-8">
+        <div class="container mx-auto px-6 text-center text-xs">
+            <p class="uppercase tracking-widest text-slate-500">&copy; 2026 Titan Legal Chambers. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="bioModal" class="fixed inset-0 z-[60] hidden">
+        <div class="absolute inset-0 bg-navy-950/95 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-5xl bg-white border-t-8 border-crimson-600 shadow-2xl rounded-sm overflow-hidden flex flex-col md:flex-row max-h-[90vh] modal-enter">
+            <div class="md:w-2/5 relative">
+                <img id="modalImg" src="" class="w-full h-80 md:h-full object-cover grayscale">
+                <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-transparent"></div>
+            </div>
+            <div class="md:w-3/5 p-12 relative overflow-y-auto">
+                <button onclick="closeModal()" class="absolute top-6 right-6 text-slate-400 hover:text-navy-900 text-3xl font-light">&times;</button>
+                
+                <span id="modalRole" class="text-crimson-700 font-bold uppercase tracking-[0.2em] text-xs block mb-2"></span>
+                <h2 id="modalName" class="font-heading text-4xl text-navy-900 font-bold mb-8 uppercase tracking-tighter"></h2>
+                
+                <div class="space-y-10 text-slate-600">
+                    <div class="border-l-4 border-slate-100 pl-6">
+                        <h4 class="text-navy-950 font-heading font-bold uppercase text-lg mb-2">Academic Foundation</h4>
+                        <p id="modalEdu" class="text-sm italic"></p>
+                    </div>
+                    <div class="border-l-4 border-slate-100 pl-6">
+                        <h4 class="text-navy-950 font-heading font-bold uppercase text-lg mb-2">Professional Admission</h4>
+                        <p id="modalBar" class="text-sm uppercase font-bold tracking-widest"></p>
+                    </div>
+                    <div class="border-l-4 border-slate-100 pl-6">
+                        <h4 class="text-navy-950 font-heading font-bold uppercase text-lg mb-2">Primary Expertise</h4>
+                        <p id="modalBio" class="leading-relaxed text-sm"></p>
+                    </div>
+                </div>
+
+                <a href="appointment.html" class="inline-block mt-12 bg-navy-950 text-white px-10 py-4 font-heading font-bold uppercase tracking-widest hover:bg-crimson-700 transition">Book Consultation</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Navbar Scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) nav.classList.add('nav-scrolled');
+            else nav.classList.remove('nav-scrolled');
+        });
+
+        // Mobile Menu
+        document.getElementById('mobileBtn').addEventListener('click', () => {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        // Team Filter
+        function filterTeam(role) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('text-white', 'border-b-2', 'border-crimson-600');
+                btn.classList.add('text-slate-400');
+            });
+            event.target.classList.add('text-white', 'border-b-2', 'border-crimson-600');
+            event.target.classList.remove('text-slate-400');
+
+            const cards = document.querySelectorAll('.member-card');
+            cards.forEach(card => {
+                if(role === 'all' || card.getAttribute('data-role') === role) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Modal Logic
+        const modal = document.getElementById('bioModal');
+        const members = {
+            'khan': {
+                name: 'Barrister S. Khan',
+                role: 'Founding Partner',
+                img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1000',
+                edu: 'Bar-at-Law (Lincoln\'s Inn), LL.M (LSE, London)',
+                bar: 'Senior Advocate, Appellate Division of the Supreme Court',
+                bio: 'Leading counsel for constitutional matters. Represents the top 1% of RMG exporters and financial institutions.'
+            },
+            'ahmed': {
+                name: 'Advocate Nusrat Ahmed',
+                role: 'Managing Partner',
+                img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000',
+                edu: 'LL.B (Honours), Dhaka University',
+                bar: 'Enrolled Advocate, Supreme Court of Bangladesh',
+                bio: 'Expert in Family Law mediation and complex Child Custody battles. She heads our corporate compliance wing.'
+            },
+            'rahman': {
+                name: 'Barrister Z. Rahman',
+                role: 'Partner (Litigation)',
+                img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000',
+                edu: 'Bar-at-Law (Gray\'s Inn), LL.B (Cardiff)',
+                bar: 'Advocate, High Court Division',
+                bio: 'The firm\'s primary criminal defense specialist. Known for securing anticipatory bail in high-profile corruption cases.'
+            },
+            'siddique': {
+                name: 'Advocate T. Siddique',
+                role: 'Partner (Advisory)',
+                img: 'https://images.unsplash.com/photo-1556157382-97dee2dcb7bf?q=80&w=1000',
+                edu: 'LL.M (Commercial Law), Jagannath University',
+                bar: 'Dhaka Taxes Bar Association Member',
+                bio: 'Advises on Income Tax Act 2023 and VAT compliance. Heads the FDI advisory unit for foreign startups.'
+            },
+            'kamal': {
+                name: 'Barrister F. Kamal',
+                role: 'Senior Associate',
+                img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1000',
+                edu: 'Bar-at-Law, Lincoln\'s Inn',
+                bar: 'High Court Division',
+                bio: 'Focuses on Artha Rin Adalat proceedings and syndicated loan defaults.'
+            },
+            'laila': {
+                name: 'Adv. Laila Bari',
+                role: 'Senior Associate',
+                img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1000',
+                edu: 'LL.B, Chittagong University',
+                bar: 'District & Sessions Court, Dhaka',
+                bio: 'Trial lawyer specializing in NI Act Section 138 (Cheque Dishonor) cases.'
+            },
+            'tarek': {
+                name: 'Adv. Tarek Zia',
+                role: 'Senior Associate',
+                img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=1000',
+                edu: 'LL.B, Northern University',
+                bar: 'Dhaka Bar Association',
+                bio: 'Specialist in land measurement disputes and partition suits.'
+            },
+            'salma': {
+                name: 'Barrister S. Azad',
+                role: 'Senior Associate',
+                img: 'https://images.unsplash.com/photo-1548142813-c348350df52b?q=80&w=1000',
+                edu: 'Bar-at-Law, Inner Temple',
+                bar: 'High Court Division',
+                bio: 'Advises on maritime disputes and Ship Arrests in Chittagong port.'
+            }
+        };
+
+        function openModal(id) {
+            const data = members[id];
+            if(!data) return;
+            document.getElementById('modalImg').src = data.img;
+            document.getElementById('modalName').innerText = data.name;
+            document.getElementById('modalRole').innerText = data.role;
+            document.getElementById('modalEdu').innerText = data.edu;
+            document.getElementById('modalBar').innerText = data.bar;
+            document.getElementById('modalBio').innerText = data.bio;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    </script>
+</body>
+</html>

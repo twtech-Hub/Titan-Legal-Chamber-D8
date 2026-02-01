@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Areas | TITAN LEGAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 800: '#1e293b', 900: '#0f172a', 950: '#020617' },
+                        crimson: { 600: '#dc2626', 700: '#b91c1c', 800: '#991b1b' },
+                        titanium: '#f1f5f9'
+                    },
+                    fontFamily: {
+                        heading: ['Oswald', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        .nav-scrolled { background-color: #0f172a; padding-top: 15px; padding-bottom: 15px; border-bottom: 2px solid #b91c1c; }
+        .service-card { transition: all 0.3s ease; }
+        .service-card:hover { transform: translateY(-5px); border-color: #dc2626; box-shadow: 0 10px 30px -10px rgba(220, 38, 38, 0.3); }
+        .filter-btn.active { background-color: #b91c1c; color: white; border-color: #b91c1c; }
+        .fade-in { animation: fadeIn 0.5s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .btn-power:hover { box-shadow: 4px 4px 0px #b91c1c; transform: translate(-2px, -2px); }
+    </style>
+</head>
+<body class="font-body text-slate-800 bg-white antialiased">
+
+    <div class="bg-crimson-800 text-white text-xs font-bold py-3 uppercase tracking-widest">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
+                <span>Supreme Court Enlisted • 24/7 Criminal Defense Unit</span>
+            </div>
+            <a href="tel:+8801711000000" class="hover:text-slate-300 transition"><i class="fas fa-phone-alt mr-2"></i>Emergency Bail: +880 1711-000000</a>
+        </div>
+    </div>
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-navy-950 text-white py-6 border-b border-slate-800">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-shield-halved text-4xl text-crimson-600"></i>
+                <div class="leading-none">
+                    <h1 class="font-heading text-3xl font-bold tracking-tighter">TITAN</h1>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-[0.4em] font-bold">Barristers & Advocates</p>
+                </div>
+            </div>
+            <ul class="hidden lg:flex gap-8 text-sm font-bold uppercase tracking-wide">
+                <li><a href="index.html" class="hover:text-crimson-500 transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-crimson-500 transition">Firm</a></li>
+                <li><a href="services.html" class="text-crimson-600">Practice</a></li>
+                <li><a href="team.html" class="hover:text-crimson-500 transition">Attorneys</a></li>
+                <li><a href="cases.html" class="hover:text-crimson-500 transition">Verdicts</a></li>
+                <li><a href="blog.html" class="hover:text-crimson-500 transition">Library</a></li>
+                <li><a href="contact.html" class="hover:text-crimson-500 transition">Contact</a></li>
+            </ul>
+            <div class="hidden lg:block">
+                <a href="appointment.html" class="border-2 border-white px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:bg-white hover:text-navy-900 transition">Book Consult</a>
+            </div>
+            <button id="mobileBtn" class="lg:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobileMenu" class="hidden bg-navy-900 border-t border-slate-800 absolute w-full left-0 top-full">
+            <ul class="flex flex-col p-6 gap-4 text-center font-heading uppercase tracking-widest">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="text-crimson-500">Practice</a></li>
+                <li><a href="appointment.html" class="bg-crimson-700 text-white py-2 block">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="relative py-32 flex items-center bg-navy-900 hero-clip">
+        <div class="absolute inset-0 opacity-40">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070" class="w-full h-full object-cover grayscale">
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="font-heading text-5xl md:text-7xl text-white font-bold mb-6">STRATEGIC ARSENAL</h1>
+            <div class="w-24 h-2 bg-crimson-600 mx-auto mb-8"></div>
+            <p class="text-slate-300 text-lg md:text-xl font-light max-w-2xl mx-auto">
+                Comprehensive legal warfare. From corporate boardrooms to the Appellate Division, we deploy specialized units to secure your interests.
+            </p>
+        </div>
+    </header>
+
+    <section class="bg-white border-b border-slate-200 sticky top-[88px] z-40 shadow-md">
+        <div class="container mx-auto px-6 py-4 overflow-x-auto">
+            <div class="flex md:justify-center gap-4 min-w-max">
+                <button onclick="filterServices('all')" class="filter-btn active border-2 border-crimson-700 text-crimson-700 px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:bg-crimson-700 hover:text-white transition">All Areas</button>
+                <button onclick="filterServices('corporate')" class="filter-btn border-2 border-slate-300 text-slate-500 px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:border-crimson-700 hover:text-crimson-700 transition">Corporate</button>
+                <button onclick="filterServices('litigation')" class="filter-btn border-2 border-slate-300 text-slate-500 px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:border-crimson-700 hover:text-crimson-700 transition">Litigation</button>
+                <button onclick="filterServices('property')" class="filter-btn border-2 border-slate-300 text-slate-500 px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:border-crimson-700 hover:text-crimson-700 transition">Land & Real Estate</button>
+                <button onclick="filterServices('advisory')" class="filter-btn border-2 border-slate-300 text-slate-500 px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:border-crimson-700 hover:text-crimson-700 transition">Advisory</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-titanium min-h-screen">
+        <div class="container mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="serviceGrid">
+
+            <div class="service-card bg-white p-10 border-t-4 border-navy-900 group relative overflow-hidden" data-category="corporate">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition"><i class="fas fa-building text-6xl text-navy-900"></i></div>
+                <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Corporate Structuring</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                    Full-service incorporation via RJSC. We handle Trade Licenses, TIN/BIN registration, and drafting of MoA/AoA for Private Limited Companies.
+                </p>
+                <ul class="text-xs text-navy-800 space-y-2 font-bold uppercase tracking-wide mb-8">
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Foreign Direct Investment (BIDA)</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Annual Returns Filing</li>
+                </ul>
+                <a href="appointment.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest border-b-2 border-crimson-700 pb-1 hover:text-navy-900 hover:border-navy-900 transition">Consult Partner</a>
+            </div>
+
+            <div class="service-card bg-white p-10 border-t-4 border-navy-900 group relative overflow-hidden" data-category="litigation">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition"><i class="fas fa-gavel text-6xl text-navy-900"></i></div>
+                <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Criminal Defense</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                    24/7 support for arrest warrants. Specialized in bail hearings in Sessions Court and Quashment (561A) petitions in the High Court Division.
+                </p>
+                <ul class="text-xs text-navy-800 space-y-2 font-bold uppercase tracking-wide mb-8">
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> White Collar Crime</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Anti-Corruption (ACC) Cases</li>
+                </ul>
+                <a href="appointment.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest border-b-2 border-crimson-700 pb-1 hover:text-navy-900 hover:border-navy-900 transition">Consult Partner</a>
+            </div>
+
+            <div class="service-card bg-white p-10 border-t-4 border-navy-900 group relative overflow-hidden" data-category="property">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition"><i class="fas fa-map-marked-alt text-6xl text-navy-900"></i></div>
+                <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Land & Real Estate</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                    Forensic verification of land deeds (CS, SA, RS Khatians). We handle partition suits, eviction notices, and developer disputes in Dhaka.
+                </p>
+                <ul class="text-xs text-navy-800 space-y-2 font-bold uppercase tracking-wide mb-8">
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Title Vetting</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Power of Attorney Disputes</li>
+                </ul>
+                <a href="appointment.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest border-b-2 border-crimson-700 pb-1 hover:text-navy-900 hover:border-navy-900 transition">Consult Partner</a>
+            </div>
+
+            <div class="service-card bg-white p-10 border-t-4 border-navy-900 group relative overflow-hidden" data-category="advisory">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition"><i class="fas fa-network-wired text-6xl text-navy-900"></i></div>
+                <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Cyber Law</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                    Defense against charges under the Digital Security Act (DSA) and Cyber Security Act. We also handle data privacy compliance for tech firms.
+                </p>
+                <ul class="text-xs text-navy-800 space-y-2 font-bold uppercase tracking-wide mb-8">
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Cyber Tribunal Defense</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> E-Commerce Policy</li>
+                </ul>
+                <a href="appointment.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest border-b-2 border-crimson-700 pb-1 hover:text-navy-900 hover:border-navy-900 transition">Consult Partner</a>
+            </div>
+
+            <div class="service-card bg-white p-10 border-t-4 border-navy-900 group relative overflow-hidden" data-category="litigation">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition"><i class="fas fa-scale-balanced text-6xl text-navy-900"></i></div>
+                <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Writ Jurisdiction</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                    Filing Writ Petitions under Article 102 of the Constitution to challenge illegal government actions, unlawful detention, or administrative errors.
+                </p>
+                <ul class="text-xs text-navy-800 space-y-2 font-bold uppercase tracking-wide mb-8">
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Public Interest Litigation</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> VAT & Tax Appeals</li>
+                </ul>
+                <a href="appointment.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest border-b-2 border-crimson-700 pb-1 hover:text-navy-900 hover:border-navy-900 transition">Consult Partner</a>
+            </div>
+
+            <div class="service-card bg-white p-10 border-t-4 border-navy-900 group relative overflow-hidden" data-category="corporate">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition"><i class="fas fa-coins text-6xl text-navy-900"></i></div>
+                <h3 class="font-heading text-2xl font-bold text-navy-900 mb-4">Banking & Finance</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                    Expertise in Artha Rin Adalat Ain. We represent banks in loan recovery suits and defend corporate borrowers in mortgage auctions.
+                </p>
+                <ul class="text-xs text-navy-800 space-y-2 font-bold uppercase tracking-wide mb-8">
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Syndicated Loan Agreements</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-square-check text-crimson-600"></i> Cheque Dishonor (NI Act)</li>
+                </ul>
+                <a href="appointment.html" class="text-crimson-700 font-bold uppercase text-xs tracking-widest border-b-2 border-crimson-700 pb-1 hover:text-navy-900 hover:border-navy-900 transition">Consult Partner</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-navy-950 text-white border-t border-slate-800">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl mb-4">THE TITAN PROTOCOL</h2>
+                <div class="w-24 h-1 bg-crimson-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6 text-center">
+                <div class="p-8 border border-slate-800 bg-navy-900 hover:border-crimson-600 transition duration-300">
+                    <span class="text-5xl font-heading font-bold text-crimson-600 block mb-4">01</span>
+                    <h4 class="font-bold uppercase tracking-widest text-sm mb-2">Discovery</h4>
+                    <p class="text-slate-400 text-xs">Forensic evidence collection & deep analysis.</p>
+                </div>
+                <div class="p-8 border border-slate-800 bg-navy-900 hover:border-crimson-600 transition duration-300">
+                    <span class="text-5xl font-heading font-bold text-crimson-600 block mb-4">02</span>
+                    <h4 class="font-bold uppercase tracking-widest text-sm mb-2">Strategy</h4>
+                    <p class="text-slate-400 text-xs">Precedent research & roadmap design.</p>
+                </div>
+                <div class="p-8 border border-slate-800 bg-navy-900 hover:border-crimson-600 transition duration-300">
+                    <span class="text-5xl font-heading font-bold text-crimson-600 block mb-4">03</span>
+                    <h4 class="font-bold uppercase tracking-widest text-sm mb-2">Action</h4>
+                    <p class="text-slate-400 text-xs">Aggressive filing, Hearing, & Advocacy.</p>
+                </div>
+                <div class="p-8 border border-slate-800 bg-navy-900 hover:border-crimson-600 transition duration-300">
+                    <span class="text-5xl font-heading font-bold text-crimson-600 block mb-4">04</span>
+                    <h4 class="font-bold uppercase tracking-widest text-sm mb-2">Result</h4>
+                    <p class="text-slate-400 text-xs">Judgment execution & asset recovery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-white">
+        <div class="container mx-auto text-center">
+            <h3 class="text-slate-400 font-bold uppercase tracking-widest text-xs mb-8">Sectors We Serve</h3>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-6 py-3 border-2 border-slate-200 text-navy-800 text-xs font-bold uppercase tracking-widest hover:border-crimson-600 hover:text-crimson-700 transition">Garments (RMG)</span>
+                <span class="px-6 py-3 border-2 border-slate-200 text-navy-800 text-xs font-bold uppercase tracking-widest hover:border-crimson-600 hover:text-crimson-700 transition">Pharmaceuticals</span>
+                <span class="px-6 py-3 border-2 border-slate-200 text-navy-800 text-xs font-bold uppercase tracking-widest hover:border-crimson-600 hover:text-crimson-700 transition">Power & Energy</span>
+                <span class="px-6 py-3 border-2 border-slate-200 text-navy-800 text-xs font-bold uppercase tracking-widest hover:border-crimson-600 hover:text-crimson-700 transition">Fintech</span>
+                <span class="px-6 py-3 border-2 border-slate-200 text-navy-800 text-xs font-bold uppercase tracking-widest hover:border-crimson-600 hover:text-crimson-700 transition">Construction</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-titanium">
+        <div class="container mx-auto max-w-3xl">
+            <h2 class="font-heading text-3xl text-navy-900 text-center mb-10">COMMON QUESTIONS</h2>
+            <div class="space-y-4">
+                <div class="bg-white shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-5 text-navy-900 font-bold text-sm uppercase tracking-wide hover:bg-slate-50 transition">
+                        <span>How long does RJSC Registration take?</span>
+                        <i class="fas fa-plus text-crimson-600"></i>
+                    </button>
+                    <div class="hidden p-5 text-slate-600 text-sm border-t border-slate-100">
+                        Once Name Clearance is obtained from RJSC, the incorporation process typically takes 5-7 working days, assuming all documents (MoA, AoA) are in order.
+                    </div>
+                </div>
+                <div class="bg-white shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-5 text-navy-900 font-bold text-sm uppercase tracking-wide hover:bg-slate-50 transition">
+                        <span>Do you handle Family Law matters?</span>
+                        <i class="fas fa-plus text-crimson-600"></i>
+                    </button>
+                    <div class="hidden p-5 text-slate-600 text-sm border-t border-slate-100">
+                        Yes, we have a dedicated team for sensitive family matters including Divorce, Child Custody, and Inheritance distribution according to Muslim/Hindu law.
+                    </div>
+                </div>
+                <div class="bg-white shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-5 text-navy-900 font-bold text-sm uppercase tracking-wide hover:bg-slate-50 transition">
+                        <span>What is the cost of a Legal Notice?</span>
+                        <i class="fas fa-plus text-crimson-600"></i>
+                    </button>
+                    <div class="hidden p-5 text-slate-600 text-sm border-t border-slate-100">
+                        Fees depend on the complexity of the issue. A standard Legal Notice starts from BDT 5,000, which includes drafting and registry delivery.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-navy-900 text-center">
+        <div class="container mx-auto max-w-2xl border-2 border-white p-10 relative">
+            <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-navy-900 px-4 text-white uppercase text-xs font-bold tracking-widest">Why Titan</div>
+            <h3 class="font-heading text-3xl text-white mb-4">RESULTS OVER HOURS</h3>
+            <p class="text-slate-300 mb-8">
+                "We operate on a value-based model. Whether it's closing a merger or securing bail, our singular focus is the winning outcome, not billable hours."
+            </p>
+            <a href="about.html" class="text-crimson-500 border-b border-crimson-500 pb-1 text-xs font-bold uppercase tracking-widest hover:text-white hover:border-white transition">Our Philosophy</a>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-white border-t border-slate-200">
+        <div class="container mx-auto text-center">
+            <h3 class="text-navy-900 font-bold mb-8 uppercase tracking-widest text-xs">Essential Resources</h3>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <a href="#" class="flex items-center gap-2 bg-slate-100 px-4 py-2 text-slate-600 text-xs hover:bg-crimson-600 hover:text-white transition font-bold uppercase"><i class="fas fa-file-pdf"></i> Company Act 1994</a>
+                <a href="#" class="flex items-center gap-2 bg-slate-100 px-4 py-2 text-slate-600 text-xs hover:bg-crimson-600 hover:text-white transition font-bold uppercase"><i class="fas fa-file-pdf"></i> Labor Act 2006</a>
+                <a href="#" class="flex items-center gap-2 bg-slate-100 px-4 py-2 text-slate-600 text-xs hover:bg-crimson-600 hover:text-white transition font-bold uppercase"><i class="fas fa-file-pdf"></i> VAT Act 2012</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-titanium text-center">
+        <h2 class="font-heading text-3xl text-navy-900 font-bold mb-4">LED BY MASTERS</h2>
+        <p class="text-slate-600 mb-8 max-w-xl mx-auto">Our practice areas are headed by Barristers and Senior Advocates with decades of experience.</p>
+        <a href="team.html" class="inline-block border-2 border-navy-900 text-navy-900 px-8 py-3 font-heading font-bold uppercase tracking-widest hover:bg-navy-900 hover:text-white transition btn-power">Meet The Council</a>
+    </section>
+
+    <section class="py-20 px-6 bg-crimson-700 text-center">
+        <h2 class="font-heading text-4xl text-white font-bold mb-4">PROTECT YOUR INTERESTS</h2>
+        <p class="text-white/90 mb-8 font-bold">Schedule a diagnostic consultation with a Senior Partner.</p>
+        <a href="appointment.html" class="inline-block bg-white text-navy-900 px-12 py-4 font-heading font-bold uppercase tracking-widest hover:bg-navy-900 hover:text-white transition shadow-xl">Book Appointment</a>
+    </section>
+
+    <footer class="bg-navy-950 text-white border-t-4 border-crimson-600 pt-16 pb-8">
+        <div class="container mx-auto px-6 text-center text-xs">
+            <p class="uppercase tracking-widest text-slate-500">&copy; 2026 Titan Legal Chambers. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu
+        document.getElementById('mobileBtn').addEventListener('click', () => {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        // FAQ Toggle
+        function toggleFaq(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            content.classList.toggle('hidden');
+            if(!content.classList.contains('hidden')) {
+                icon.classList.remove('fa-plus');
+                icon.classList.add('fa-minus');
+                btn.classList.add('bg-slate-50');
+            } else {
+                icon.classList.remove('fa-minus');
+                icon.classList.add('fa-plus');
+                btn.classList.remove('bg-slate-50');
+            }
+        }
+
+        // Filter Logic
+        function filterServices(category) {
+            // Button Styles
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-crimson-700', 'text-white', 'border-crimson-700');
+                btn.classList.add('text-slate-500', 'border-slate-300');
+            });
+            event.target.classList.add('active', 'bg-crimson-700', 'text-white', 'border-crimson-700');
+            event.target.classList.remove('text-slate-500', 'border-slate-300');
+
+            // Card Display
+            const cards = document.querySelectorAll('.service-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'block';
+                    card.classList.add('fade-in');
+                } else {
+                    card.style.display = 'none';
+                    card.classList.remove('fade-in');
+                }
+            });
+        }
+    </script>
+</body>
+</html>

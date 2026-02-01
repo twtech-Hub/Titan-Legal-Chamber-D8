@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Legacy | TITAN LEGAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { 800: '#1e293b', 900: '#0f172a', 950: '#020617' },
+                        crimson: { 600: '#dc2626', 700: '#b91c1c', 800: '#991b1b' },
+                        titanium: '#f1f5f9'
+                    },
+                    fontFamily: {
+                        heading: ['Oswald', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        .nav-scrolled { background-color: #0f172a; padding-top: 15px; padding-bottom: 15px; border-bottom: 2px solid #b91c1c; }
+        .timeline-line { position: absolute; left: 50%; transform: translateX(-50%); width: 2px; height: 100%; background: #e2e8f0; z-index: 0; }
+        .btn-power:hover { box-shadow: 4px 4px 0px #b91c1c; transform: translate(-2px, -2px); }
+    </style>
+</head>
+<body class="font-body text-slate-800 bg-white antialiased">
+
+    <div class="bg-crimson-800 text-white text-xs font-bold py-3 uppercase tracking-widest">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
+                <span>Supreme Court Enlisted • 24/7 Criminal Defense Unit</span>
+            </div>
+            <a href="tel:+8801711000000" class="hover:text-slate-300 transition"><i class="fas fa-phone-alt mr-2"></i>Emergency Bail: +880 1711-000000</a>
+        </div>
+    </div>
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-navy-950 text-white py-6 border-b border-slate-800">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-shield-halved text-4xl text-crimson-600"></i>
+                <div class="leading-none">
+                    <h1 class="font-heading text-3xl font-bold tracking-tighter">TITAN</h1>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-[0.4em] font-bold">Barristers & Advocates</p>
+                </div>
+            </div>
+            <ul class="hidden lg:flex gap-8 text-sm font-bold uppercase tracking-wide">
+                <li><a href="index.html" class="hover:text-crimson-500 transition">Home</a></li>
+                <li><a href="about.html" class="text-crimson-600">Firm</a></li>
+                <li><a href="services.html" class="hover:text-crimson-500 transition">Practice</a></li>
+                <li><a href="team.html" class="hover:text-crimson-500 transition">Attorneys</a></li>
+                <li><a href="cases.html" class="hover:text-crimson-500 transition">Verdicts</a></li>
+                <li><a href="blog.html" class="hover:text-crimson-500 transition">Library</a></li>
+                <li><a href="contact.html" class="hover:text-crimson-500 transition">Contact</a></li>
+            </ul>
+            <div class="hidden lg:block">
+                <a href="appointment.html" class="border-2 border-white px-6 py-2 font-heading font-bold uppercase tracking-widest text-sm hover:bg-white hover:text-navy-900 transition">Book Consult</a>
+            </div>
+            <button id="mobileBtn" class="lg:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobileMenu" class="hidden bg-navy-900 border-t border-slate-800 absolute w-full left-0 top-full">
+            <ul class="flex flex-col p-6 gap-4 text-center font-heading uppercase tracking-widest">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="text-crimson-500">Firm</a></li>
+                <li><a href="appointment.html" class="bg-crimson-700 text-white py-2 block">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="relative py-32 flex items-center bg-navy-900 hero-clip">
+        <div class="absolute inset-0 opacity-30">
+            <img src="https://images.unsplash.com/photo-1575505586569-646b2ca898fc?q=80&w=2070" class="w-full h-full object-cover grayscale">
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <span class="bg-crimson-700 text-white px-4 py-1 text-xs font-bold uppercase tracking-[0.2em] mb-6 inline-block">Established 1998</span>
+            <h1 class="font-heading text-5xl md:text-7xl text-white font-bold mb-6">BUILT ON PRECEDENT</h1>
+            <p class="text-slate-300 text-lg md:text-xl font-light max-w-2xl mx-auto">
+                From the historic corridors of the Old High Court to the corporate skyline of Gulshan, Titan Legal has been the architect of Bangladeshi jurisprudence for over two decades.
+            </p>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="container mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-navy-900"></div>
+                <img src="https://images.unsplash.com/photo-1545155447-da770df224f6?q=80&w=2070" class="w-full shadow-2xl grayscale hover:grayscale-0 transition duration-700 relative z-10">
+                <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-crimson-600"></div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="font-heading text-4xl font-bold text-navy-900 mb-6">THE GENESIS</h2>
+                <p class="text-slate-600 mb-6 leading-relaxed text-justify">
+                    In the late 90s, the Bangladeshi legal landscape was fragmented. Titan Legal was founded by Barrister S. Khan with a singular vision: to bring **international standards of corporate counsel** to Dhaka. Starting as a boutique litigation chamber in Purana Paltan, we quickly earned a reputation for handling high-stakes Writ Petitions against government overreach.
+                </p>
+                <p class="text-slate-600 leading-relaxed text-justify mb-8">
+                    Today, we operate from a state-of-the-art facility in Gulshan-1, yet our ethos remains unchanged. We combine the grit of the lower courts with the sophistication required for cross-border M&A deals.
+                </p>
+                <div class="flex gap-12 border-t border-slate-200 pt-8">
+                    <div>
+                        <span class="block text-4xl font-heading font-bold text-crimson-600">25+</span>
+                        <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Years Active</span>
+                    </div>
+                    <div>
+                        <span class="block text-4xl font-heading font-bold text-navy-900">500+</span>
+                        <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Landmark Cases</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-navy-950 text-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl font-bold">THE TITAN CODE</h2>
+                <div class="w-24 h-1 bg-crimson-600 mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-navy-900 p-8 border border-slate-800 hover:border-crimson-600 transition group">
+                    <i class="fas fa-chess-king text-4xl text-crimson-600 mb-6 group-hover:scale-110 transition"></i>
+                    <h3 class="font-heading text-2xl font-bold mb-4">Strategic Dominance</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">We do not play for a draw. Every motion, every affidavit is calculated to secure an absolute win for our client.</p>
+                </div>
+                <div class="bg-navy-900 p-8 border border-slate-800 hover:border-crimson-600 transition group">
+                    <i class="fas fa-file-shield text-4xl text-crimson-600 mb-6 group-hover:scale-110 transition"></i>
+                    <h3 class="font-heading text-2xl font-bold mb-4">Total Confidentiality</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">In a connected city like Dhaka, privacy is power. We utilize encrypted comms and strict NDAs for all high-profile matters.</p>
+                </div>
+                <div class="bg-navy-900 p-8 border border-slate-800 hover:border-crimson-600 transition group">
+                    <i class="fas fa-scale-balanced text-4xl text-crimson-600 mb-6 group-hover:scale-110 transition"></i>
+                    <h3 class="font-heading text-2xl font-bold mb-4">Unwavering Ethics</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">We fight hard, but we fight clean. Our reputation with the Bench is our most valuable asset, and we protect it fiercely.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white overflow-hidden">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="font-heading text-4xl font-bold text-navy-900 text-center mb-16">CHRONICLES OF GROWTH</h2>
+            <div class="relative py-10">
+                <div class="timeline-line hidden md:block"></div>
+                
+                <div class="grid md:grid-cols-2 gap-12 mb-12 items-center relative z-10">
+                    <div class="text-right md:pr-12">
+                        <h3 class="font-heading text-5xl text-navy-900 font-bold">1998</h3>
+                        <h4 class="text-crimson-600 font-bold uppercase text-sm mb-2">Foundation</h4>
+                        <p class="text-slate-600 text-sm">Chambers established in Purana Paltan focusing on Civil Litigation.</p>
+                    </div>
+                    <div class="hidden md:flex justify-center">
+                        <div class="w-4 h-4 bg-crimson-600 rounded-full ring-4 ring-white shadow-xl"></div>
+                    </div>
+                    <div class="md:pl-12"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 mb-12 items-center relative z-10">
+                    <div class="md:text-right md:pr-12"></div>
+                    <div class="hidden md:flex justify-center">
+                        <div class="w-4 h-4 bg-navy-900 rounded-full ring-4 ring-white shadow-xl"></div>
+                    </div>
+                    <div class="md:pl-12">
+                        <h3 class="font-heading text-5xl text-navy-900 font-bold">2008</h3>
+                        <h4 class="text-crimson-600 font-bold uppercase text-sm mb-2">High Court Enrollment</h4>
+                        <p class="text-slate-600 text-sm">Partners enrolled in the High Court Division. Secured first landmark Writ against RAJUK.</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 mb-12 items-center relative z-10">
+                    <div class="text-right md:pr-12">
+                        <h3 class="font-heading text-5xl text-navy-900 font-bold">2015</h3>
+                        <h4 class="text-crimson-600 font-bold uppercase text-sm mb-2">Corporate Shift</h4>
+                        <p class="text-slate-600 text-sm">Relocation to Gulshan-1. Launch of specialized FDI and Taxation wing.</p>
+                    </div>
+                    <div class="hidden md:flex justify-center">
+                        <div class="w-4 h-4 bg-navy-900 rounded-full ring-4 ring-white shadow-xl"></div>
+                    </div>
+                    <div class="md:pl-12"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center relative z-10">
+                    <div class="md:text-right md:pr-12"></div>
+                    <div class="hidden md:flex justify-center">
+                        <div class="w-4 h-4 bg-crimson-600 rounded-full ring-4 ring-white shadow-xl"></div>
+                    </div>
+                    <div class="md:pl-12">
+                        <h3 class="font-heading text-5xl text-navy-900 font-bold">2025</h3>
+                        <h4 class="text-crimson-600 font-bold uppercase text-sm mb-2">Market Leader</h4>
+                        <p class="text-slate-600 text-sm">Ranked Tier 1 for Commercial Litigation. 50+ Associate Attorneys.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-titanium relative">
+        <div class="container mx-auto flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-1/3">
+                <div class="border-8 border-white shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1556157382-97dee2dcb7bf?q=80&w=1000" class="w-full grayscale">
+                </div>
+            </div>
+            <div class="md:w-2/3">
+                <i class="fas fa-quote-left text-5xl text-navy-300 mb-6"></i>
+                <h3 class="font-heading text-3xl md:text-4xl text-navy-900 font-bold leading-tight mb-6">
+                    "The law is a living instrument. To serve our clients, we must wield it with both the precision of a surgeon and the force of a hammer."
+                </h3>
+                <h4 class="text-crimson-600 font-bold uppercase tracking-widest">Barrister S. Khan</h4>
+                <p class="text-sm font-bold text-slate-500 uppercase mt-1">Founder & Head of Chambers</p>
+                <div class="mt-8 flex gap-4">
+                    <span class="bg-white border border-slate-300 px-4 py-2 text-xs font-bold uppercase">Lincoln's Inn</span>
+                    <span class="bg-white border border-slate-300 px-4 py-2 text-xs font-bold uppercase">Dhaka Bar</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-navy-950">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <h2 class="font-heading text-4xl text-white font-bold">THE TITAN HQ</h2>
+                <p class="text-slate-400 text-sm uppercase tracking-widest">Gulshan-1, Dhaka</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 h-96">
+                <div class="col-span-2 row-span-2 relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                    <div class="absolute bottom-0 left-0 bg-crimson-700 text-white text-xs font-bold uppercase px-4 py-2">Conference Hall</div>
+                </div>
+                <div class="relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1000" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                </div>
+                <div class="relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1000" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                </div>
+                <div class="col-span-2 relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=1000" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                    <div class="absolute bottom-0 left-0 bg-crimson-700 text-white text-xs font-bold uppercase px-4 py-2">Legal Library</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-white border-b border-slate-200">
+        <div class="container mx-auto max-w-5xl flex flex-col md:flex-row gap-12 items-center bg-slate-50 p-12 border-l-8 border-crimson-600">
+            <div class="md:w-3/4">
+                <h3 class="font-heading text-3xl text-navy-900 font-bold mb-4">DUTY TO JUSTICE</h3>
+                <p class="text-slate-600 leading-relaxed mb-0">
+                    Power implies responsibility. Titan Legal dedicates 500 attorney-hours annually to **Pro Bono** cases, focusing on wrongful detention and land rights for marginalized communities in rural Bangladesh. We believe justice should not be a luxury.
+                </p>
+            </div>
+            <div class="md:w-1/4 text-center">
+                <a href="contact.html" class="inline-block border-2 border-navy-900 text-navy-900 px-8 py-3 font-heading font-bold uppercase tracking-widest hover:bg-navy-900 hover:text-white transition btn-power">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-white">
+        <div class="container mx-auto text-center">
+            <h3 class="text-slate-400 font-bold uppercase tracking-widest text-xs mb-8">Affiliations & Memberships</h3>
+            <div class="flex flex-wrap justify-center gap-12 text-4xl text-slate-300">
+                <i class="fas fa-scale-balanced hover:text-crimson-600 transition"></i>
+                <i class="fas fa-globe hover:text-crimson-600 transition"></i>
+                <i class="fas fa-gavel hover:text-crimson-600 transition"></i>
+                <i class="fas fa-landmark hover:text-crimson-600 transition"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-navy-900 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+        <div class="relative z-10 max-w-2xl mx-auto">
+            <h2 class="font-heading text-4xl text-white font-bold mb-4">JOIN THE ELITE</h2>
+            <p class="text-slate-400 mb-8">We recruit the top 1% of law graduates. Pupillage applications for the 2026 session are now open.</p>
+            <a href="contact.html" class="bg-crimson-600 text-white px-8 py-3 font-heading font-bold uppercase tracking-widest hover:bg-white hover:text-navy-900 transition shadow-lg">Submit CV</a>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-white text-center">
+        <h2 class="font-heading text-4xl text-navy-900 font-bold mb-4">PARTNER WITH HISTORY</h2>
+        <p class="text-slate-600 mb-8 max-w-xl mx-auto">Don't settle for average counsel. Align yourself with a firm that defines the standard.</p>
+        <a href="appointment.html" class="text-crimson-600 font-bold border-b-2 border-crimson-600 pb-1 hover:text-navy-900 hover:border-navy-900 transition uppercase text-sm tracking-widest">Schedule Consultation</a>
+    </section>
+
+    <footer class="bg-navy-950 text-white border-t-4 border-crimson-600">
+        <div class="container mx-auto px-6 py-16 grid md:grid-cols-4 gap-12 text-sm">
+            <div>
+                <h3 class="font-heading text-2xl font-bold mb-6 text-crimson-500">TITAN</h3>
+                <p class="text-slate-400 leading-relaxed mb-4">
+                    Dhaka's fortress of legal defense. We serve corporations and individuals with unyielding dedication.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase tracking-widest mb-6">Practice</h4>
+                <ul class="space-y-3 text-slate-400">
+                    <li><a href="services.html" class="hover:text-white transition">Corporate Law</a></li>
+                    <li><a href="services.html" class="hover:text-white transition">Criminal Defense</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase tracking-widest mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-slate-400">
+                    <li><a href="about.html" class="hover:text-white transition">Legacy</a></li>
+                    <li><a href="team.html" class="hover:text-white transition">Partners</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase tracking-widest mb-6">Contact</h4>
+                <ul class="space-y-3 text-slate-400">
+                    <li class="flex items-start gap-3"><i class="fas fa-map-marker-alt mt-1 text-crimson-500"></i> Level 10, Titan Tower, Gulshan-1</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-phone text-crimson-500"></i> +880 2 988-0000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-black py-4 text-center text-xs text-slate-600 uppercase tracking-widest">
+            &copy; 2026 Titan Legal Chambers. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobileBtn').addEventListener('click', () => {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
